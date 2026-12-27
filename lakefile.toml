@@ -1,0 +1,13 @@
+name = "BlockWords"
+version = "1.0.0"
+defaultTargets = ["Solution"]
+
+[[lean_lib]]
+name = "BlockWords"
+globs = ["BlockWords.+"]
+
+[[lean_lib]]
+name = "Solution"
+
+[[lean_lib]]
+name = "Challenge"

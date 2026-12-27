@@ -1,0 +1,6 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": ["Plain.never_halts", "Plain.never_halts_relative"],
+  "permitted_axioms": ["propext", "Classical.choice", "Quot.sound"]
+}
